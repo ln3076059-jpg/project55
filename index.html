@@ -1,0 +1,699 @@
+﻿
+<!doctype html>
+    <html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+                <title>WEBSITE KINH DOANH MÁY TÍNH</title>
+        <link rel="shortcut icon" href="assets/images/fav.png" type="image/x-icon">
+        <link rel="shortcut icon" href="assets/images/fav.jpg">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/vendor/bootstrap-icons/font/bootstrap-icons.css">
+        <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+        <style>
+            .menu-bar {
+    background-color: #dc3545; /* Same bg-danger */
+    border-top: 4px solid #c82333; /* Adding a darker border for visual contrast */
+}
+
+.menu-bar .container h6 {
+    color: #ffffff;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.menu-bar .navcol {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* Adjust space between menu items */
+    padding: 0;
+    margin: 0;
+}
+
+.menu-bar .navcol li {
+    padding: 10px 15px; /* Adding padding to the list items for more clickable area */
+    margin-left: 50px;
+}
+
+.menu-bar .navcol a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .menu-bar .navcol {
+        display: none; /* Hiding menu on small devices */
+    }
+
+    .menu-bar h6 {
+        display: block;
+    }
+}
+.menu-bar .navcol .inner-div ul li {
+    padding: 10px;
+}
+
+.menu-bar .navcol .inner-div ul li a {
+    color: #333;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.menu-bar .navcol .inner-div ul li a:hover {
+    color: #dc3545;
+}
+
+.menu-bar .navcol li:hover .inner-div {
+    display: block;
+}
+
+
+        </style>
+    </head>
+    <body>
+        <header class="container-fluid bg-white">
+            <div class="header-top bg-gray  border-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <ul class="d-inline-flex pt-0 pt-md-2 fs-6">
+                                <li class="p-2 "><i class="bi bi-envelope"></i> admin@gmail.com</li>
+                                <li class="p-2 d-none d-md-block"><i class="bi bi-headphones"></i> 0969383130</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4 d-flex align-items-end">
+                            <ul class="ms-auto d-inline-flex">
+                                <li class="p-2"><a href="signup.html"><button class="btn px-4 btn-danger">Đăng ký</button></a></li>
+                                <li class="p-2"><a href="login.html"><button class="btn px-4 btn-outline-danger">Đăng nhập</button></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="logo-contaienr p-2">
+                 <div class="container">
+                     <div class="row">
+                         <div class="col-md-3 col-9 pt-1 pb-2">
+                            <a href="index.html">
+                                <img class="logo" src="assets/images/logo4.png" alt="">
+                            </a> 
+                         </div>
+                         <div class="col-md-6 d-none d-md-block pt-2">
+                              <div class="input-group pt-1 mb-0">
+                                  <input type="text" class="form-control border-end-0 mb-0" placeholder="Tìm kiếm" aria-label="Recipient's username" aria-describedby="basic-addon2">
+                                  <span class="input-group-text sit border-start-0" id="basic-addon2"><i class="bi bi-search"></i></span>
+                            </div>
+                         </div>
+                         <div class="col-md-3 col-3 pt-1 text-end">
+                             <a href="cart.html">
+                                 <button type="button" class="btn btn-light shadow-md border position-relative">
+                                  <i class="bi fs-4 bi-basket"></i>
+                                  <span class="position-absolute fs-6 top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    2
+
+                                  </span>
+                                </button>
+                             </a>
+                            
+                            <button type="button" class="btn d-none d-md-inline-block ms-3 btn-light shadow-md border position-relative">
+                              <i class="bi fs-4 bi-heart"></i>
+                              <span class="position-absolute fs-6 top-0 start-100 translate-middle badge rounded-pill bg-warning">
+                                2
+                               
+                              </span>
+                            </button>
+                            
+                         </div>
+                     </div>
+                 </div>   
+            </div>
+            <div class="menu-bar bg-danger container-fluid border-top">
+                <div class="container">
+                    <h6 class="d-md-none text-white p-3 mb-0 fw-bold">
+                        Menu 
+                        <a class="text-white" data-bs-target="#menu" data-bs-toggle="collapse" aria-expanded="false" aria-controls="menu">
+                            <i class="bi cp bi-list float-end fs-1 dmji"></i>
+                        </a> 
+                    </h6>
+                    <ul id="menu" class="navcol fw-bold d-none d-md-inline-flex">
+                        <li class="p-21 px-4 active" style="margin-left: 200px;">
+                            <a class="text-white" href="index.html">Trang chủ</a>
+                        </li>
+                        <li class="p-21 px-4"><a class="text-white" href="product.html">Sản phẩm <i class="bi pt-2 bi-chevron-down"></i></a> 
+                                                        <div class="inner-div">
+                                <ul class="">
+                                    <li><a href="product.html">Laptop Gaming</a></li>
+                                    <li><a href="product.html">PC Gaming</a></li>
+                                    <li><a href="product.html">Màn hình máy tính</a></li>
+                                    <li><a href="product.html">Bàn phím cơ</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="p-21 px-4">
+                            <a class="text-white" href="about.html">Giới thiệu</a>
+                        </li>
+                        <li class="p-21 px-4">
+                            <a class="text-white" href="contact.html">Liên hệ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </header>
+        
+        <div class="slider">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="assets/images/gearvn/gearvn-09.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gearvn/gearvn-10.jpg" class="d-block w-100" alt="...">
+                </div>
+               
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+        </div>
+        
+        <div class="latest-products pt-5 pb-0">
+            <div class="container-xl">
+                <div class="section-tile row">
+                    <div class="col-md-10 text-center mx-auto">
+                        <h2>Sản phẩm nổi bật </h2>
+                        <p>Danh sách sản phẩm mẫu được cập nhật từ dữ liệu nội bộ, hiển thị đầy đủ tên và hình ảnh thực tế để bạn tham khảo nhanh.</p>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p01.jpg" alt="Bàn phím AKKO ACR Pro Alice Plus Spray Paint White AKKO CS switch" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Bàn phím AKKO ACR Pro Alice Plus Spray Paint White AKKO CS switch</h4>
+                                <b class="fs-5 text-danger">2,990,000 đ</b>
+                                <s class="fs-6 ps-2">3,438,500 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p02.png" alt="Bàn phím AULA F75 có dây (Đen Red switch) F7513" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Bàn phím AULA F75 có dây (Đen Red switch) F7513</h4>
+                                <b class="fs-5 text-danger">650,000 đ</b>
+                                <s class="fs-6 ps-2">747,500 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p03.png" alt="Bàn phím AULA F75 có dây (Trắng Red switch) F7512" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Bàn phím AULA F75 có dây (Trắng Red switch) F7512</h4>
+                                <b class="fs-5 text-danger">650,000 đ</b>
+                                <s class="fs-6 ps-2">747,500 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p04.jpg" alt="Chuột ASUS ROG Strix Impact III Wireless" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Chuột ASUS ROG Strix Impact III Wireless</h4>
+                                <b class="fs-5 text-danger">1,090,000 đ</b>
+                                <s class="fs-6 ps-2">1,253,500 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p05.png" alt="Chuột ASUS ROG Strix Impact III Wireless White" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Chuột ASUS ROG Strix Impact III Wireless White</h4>
+                                <b class="fs-5 text-danger">1,090,000 đ</b>
+                                <s class="fs-6 ps-2">1,253,500 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p06.jpg" alt="Chuột Logitech G102 LightSync Black" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Chuột Logitech G102 LightSync Black</h4>
+                                <b class="fs-5 text-danger">400,000 đ</b>
+                                <s class="fs-6 ps-2">460,000 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p07.jpg" alt="Chuột Logitech G102 LightSync White" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Chuột Logitech G102 LightSync White</h4>
+                                <b class="fs-5 text-danger">400,000 đ</b>
+                                <s class="fs-6 ps-2">460,000 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <div class="bg-white p-2 shadow-md h-100">
+                            <div class="text-center">
+                                <a href="detail.html">
+                                    <img src="assets/images/gearvn/products/p08.png" alt="Chuột Logitech G304 Wireless" width="300" height="200">
+                                </a>
+                            </div>
+                            <div class="detail p-2">
+                                <h4 class="mb-1 fs-6 fw-bold">Chuột Logitech G304 Wireless</h4>
+                                <b class="fs-5 text-danger">720,000 đ</b>
+                                <s class="fs-6 ps-2">828,000 đ</s>
+                                <ul class="mt-1 vgth">
+                                    <li class="fs-8">
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi text-warning bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </li>
+                                </ul>
+                                <div class="row pt-2">
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn mb-2 fw-bold w-100 btn-danger">Mua ngay</button>
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <a href="detail.html">
+                                            <button class="btn fw-bold w-100 btn-outline-danger">Chi tiết</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+</div>
+            </div>
+        </div>
+        
+        
+        <div class="ad-cover container-fluid pb-4">
+            <div class="container-lg">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="bg-white shadow-md p-2" src="assets/images/gearvn/gearvn-01.png" alt="" width="400" height="200">
+                    </div>
+                    <div class="col-md-4">
+                        <img class="bg-white shadow-md p-2" src="assets/images/gearvn/gearvn-05.png" alt="" width="400" height="200">
+                    </div>
+                    <div class="col-md-4">
+                        <img class="bg-white shadow-md p-2" src="assets/images/gearvn/gearvn-08.png" alt="" width="400" height="200">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="popular-brands big-padding bg-white container-fluid">
+            <div class="container">
+                 <div class="section-tile row">
+                    <div class="col-md-10 text-center mx-auto">
+                        <h2>Bộ sưu tập banner</h2>
+                        <p>Bộ ảnh trong thư mục assets/images/gearvn đã được gắn trực tiếp vào trang chủ để đồng bộ giao diện máy tính.</p>
+                    </div>
+                </div>
+                <div class="row pt-5">
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-01.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-02.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-03.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-04.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-05.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-06.jpg" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-07.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-08.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-09.jpg" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-10.jpg" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-11.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-4">
+                        <div class="brand-cover">
+                            <img src="assets/images/gearvn/gearvn-12.png" alt="Banner Shop">
+                        </div>
+                    </div>
+                
+</div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="inner">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-3 foot-about">
+                            <h4>Về Chúng Tôi</h4>
+                            <p>Chúng tôi cung cấp các sản phẩm máy tính và linh kiện an toàn, chất lượng cao cho mọi người dùng. Với nhiều năm kinh nghiệm, chúng tôi cam kết mang đến sự tiện nghi và hiệu quả vượt trội trong công việc và giải trí hằng ngày.</p>
+                            <ul>
+                                <li>Quận 1, Thành phố Hồ Chí Minh</li>
+                                <li>support@maytinh.vn</li>
+                                <li>+84 123 456 789</li>
+                            </ul>
+                        </div>
+        
+                        <div class="col-md-3 foot-post">
+                            <h4>Bài Viết Mới Nhất</h4>
+        
+                            <div class="post-row">
+                                <div class="image">
+                                    <img src="assets/images/blog/33.jpg" alt="Đồ điện tử an toàn cho trẻ">
+                                </div>
+                                <div class="detail ps-2">
+                                    <p>Top 5 Thiết Bị Máy Tính Đáng Mua Trong Năm 2026</p>
+                                </div>
+                            </div>
+        
+                            <div class="post-row">
+                                <div class="image">
+                                    <img src="assets/images/blog/44.jpg" alt="Lego phát triển trí tuệ">
+                                </div>
+                                <div class="detail p-2">
+                                    <p>Máy Tính Và Những Lợi Ích Cho Công Việc Và Giải Trí</p>
+                                </div>
+                            </div>
+        
+                            <div class="post-row">
+                                <div class="image">
+                                    <img src="assets/images/blog/55.jpeg" alt="Cách chọn Đồ điện tử">
+                                </div>
+                                <div class="detail ps-2">
+                                    <p>Máy Tính Và Những Lợi Ích Cho Công Việc Và Giải Trí</p>
+                                </div>
+                            </div>
+                        </div>
+        
+                                      <div class="col-md-3 foot-services">
+    <h4>Danh Mục Nổi Bật</h4>
+    <ul>
+        <li><a href="product.html">Laptop gaming</a></li>
+        <li><a href="product.html">Laptop văn phòng</a></li>
+        <li><a href="product.html">PC gaming</a></li>
+        <li><a href="product.html">PC văn phòng</a></li>
+        <li><a href="product.html">Màn hình máy tính</a></li>
+        <li><a href="product.html">Bàn phím cơ</a></li>
+        <li><a href="product.html">Chuột máy tính</a></li>
+        <li><a href="product.html">Tai nghe gaming</a></li>
+        <li><a href="product.html">Linh kiện PC</a></li>
+        <li><a href="product.html">Ghế gaming</a></li>
+        <li><a href="product.html">Phần mềm bản quyền</a></li>
+    </ul>
+</div>
+
+<div class="col-md-3 foot-news">
+                            <h4>Nhận Tin Tức</h4>
+                            <p>Đăng ký để nhận những thông tin mới nhất về sản phẩm và ưu đãi từ chúng tôi.</p>
+        
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control mb-0" placeholder="Nhập email của bạn" aria-label="Email" aria-describedby="basic-addon2">
+                                <div class="input-group-append">
+                                    <span class="input-group-text bg-danger" id="basic-addon2"><i class="bi text-white bi-send"></i></span>
+                                </div>
+                            </div>
+        
+                            <ul class="social-icons">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-linkedin"></i></li>
+                                <li><i class="bi bi-pinterest"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="copy">
+            <div class="container">
+                <p>2023 &copy; Đăng ký bản quyền | Thiết kế bởi Website Máy Tính
+</p>
+        
+                <span class="social-links">
+                    <a href="index.html"><i class="fab fa-github"></i></a>
+                    <a href="index.html"><i class="fab fa-google-plus-g"></i></a>
+                    <a href="index.html"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="index.html"><i class="fab fa-twitter"></i></a>
+                    <a href="index.html"><i class="fab fa-facebook-f"></i></a>
+                </span>
+            </div>
+        </div>
+        
+        
+    </bod>
+    <script src="assets/js/jquery-3.2.1.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/plugins/scroll-fixed/jquery-scrolltofixed-min.js"></script>
+    <script src="assets/plugins/testimonial/js/owl.carousel.min.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</html>
+
+
+
+
+
+
+
+
+
+
